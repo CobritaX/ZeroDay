@@ -1,0 +1,5 @@
+node_modules/
+clicks.log
+.env
+npm-debug.log
+yarn-error.log

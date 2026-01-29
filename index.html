@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ZERODAY // Neon Ritual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;500;700&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-api-base="">
+    <div class="ambient"></div>
+    <div class="halo"></div>
+    <div class="grid"></div>
+    <div class="matrix"></div>
+    <div class="scanlines"></div>
+    <div class="particles"></div>
+    <div class="noise"></div>
+    <div class="vignette"></div>
+
+    <audio id="bg-audio" autoplay loop preload="auto">
+      <source src="audio/tussi-warriors-a-pelo.mp3" type="audio/mpeg" />
+    </audio>
+
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="prompt">&gt;_</span>
+          <span>ZERODAY</span>
+          <span class="sig">[CORE]</span>
+        </div>
+        <div class="status">SYSTEM_ACTIVE</div>
+      </header>
+
+      <section class="stage">
+        <article class="card screen">
+          <div class="media-frame">
+            <iframe
+              class="tenor"
+              src="https://tenor.com/embed/15741540080170241448"
+              title="Tenor GIF"
+              frameborder="0"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+
+        <article class="card panel">
+          <div class="panel-head">
+            <div class="pulse"></div>
+            <div>
+              <div class="title">A Pelo</div>
+              <div class="subtitle">Tussi Warriors</div>
+            </div>
+            <div class="badge">LIVE</div>
+          </div>
+
+          <div id="privacy-note" class="notice" role="status">
+            <span class="notice-dot"></span>
+            Toca para activar audio. Al interactuar se registra tu IP y ubicacion aproximada por seguridad.
+          </div>
+
+          <div class="controls volume-only">
+            <label class="volume" for="volume">
+              <span class="volume-icon">VOL</span>
+              <input
+                id="volume"
+                class="volume-slider"
+                type="range"
+                min="0"
+                max="100"
+                value="70"
+                aria-label="Volumen"
+              />
+            </label>
+          </div>
+
+          <div class="audio-visual" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </article>
+
+        <article class="card user">
+          <div class="avatar">Z</div>
+          <div>
+            <div class="user-name">Usuario: zeroday01</div>
+            <div class="user-status">
+              <span class="dot"></span>
+              En linea
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
