@@ -71,6 +71,7 @@ app.use(express.json({ limit: "10kb" }));
 app.use(express.urlencoded({ extended: false, limit: "10kb" }));
 
 const rootDir = __dirname;
+const publicSiteUrl = process.env.PUBLIC_SITE_URL || "";
 
 app.get("/favicon.ico", (req, res) => {
   res.status(204).end();
@@ -107,6 +108,9 @@ app.use(globalLimiter);
 app.use("/api", corsForApi);
 
 app.get("/", (req, res) => {
+  if (publicSiteUrl) {
+    return res.redirect(302, publicSiteUrl);
+  }
   res.sendFile(path.join(rootDir, "index.html"));
 });
 
